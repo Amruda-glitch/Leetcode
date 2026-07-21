@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0231-power-of-two](https://github.com/Amruda-glitch/Leetcode/tree/main/0231-power-of-two/) | Easy |
 | [2413-smallest-even-multiple](https://github.com/Amruda-glitch/Leetcode/tree/main/2413-smallest-even-multiple/) | Easy |
+| [2544-alternating-digit-sum](https://github.com/Amruda-glitch/Leetcode/tree/main/2544-alternating-digit-sum/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
