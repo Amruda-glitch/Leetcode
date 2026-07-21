@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0231-power-of-two](https://github.com/Amruda-glitch/Leetcode/tree/main/0231-power-of-two/) | Easy |
+| [0326-power-of-three](https://github.com/Amruda-glitch/Leetcode/tree/main/0326-power-of-three/) | Easy |
 | [2413-smallest-even-multiple](https://github.com/Amruda-glitch/Leetcode/tree/main/2413-smallest-even-multiple/) | Easy |
 | [2544-alternating-digit-sum](https://github.com/Amruda-glitch/Leetcode/tree/main/2544-alternating-digit-sum/) | Easy |
 ## Bit Manipulation
@@ -17,6 +18,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0231-power-of-two](https://github.com/Amruda-glitch/Leetcode/tree/main/0231-power-of-two/) | Easy |
+| [0326-power-of-three](https://github.com/Amruda-glitch/Leetcode/tree/main/0326-power-of-three/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
