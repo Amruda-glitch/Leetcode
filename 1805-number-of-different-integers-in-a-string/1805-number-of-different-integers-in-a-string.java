@@ -13,11 +13,17 @@ class Solution {
                 str+=word.charAt(l);
                 l++;
             }
+            String res = "";
             int m = 0;
+
             while (m < str.length() - 1 && str.charAt(m) == '0') {
                 m++;
             }
-            set.add(str.substring(m));
+            while (m < str.length()) {
+                res += str.charAt(m);
+                m++;
+            }
+            set.add(res);
         }
         return set.size();
     }
