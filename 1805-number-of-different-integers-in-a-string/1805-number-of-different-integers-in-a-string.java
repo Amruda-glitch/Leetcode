@@ -13,7 +13,6 @@ class Solution {
                 str+=word.charAt(l);
                 l++;
             }
-          
             int m = 0;
             while (m < str.length() - 1 && str.charAt(m) == '0') {
                 m++;
