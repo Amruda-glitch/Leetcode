@@ -46,6 +46,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0011-container-with-most-water](https://github.com/Amruda-glitch/Leetcode/tree/main/0011-container-with-most-water/) | Medium |
 | [0027-remove-element](https://github.com/Amruda-glitch/Leetcode/tree/main/0027-remove-element/) | Easy |
 | [0704-binary-search](https://github.com/Amruda-glitch/Leetcode/tree/main/0704-binary-search/) | Easy |
+| [0977-squares-of-a-sorted-array](https://github.com/Amruda-glitch/Leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Amruda-glitch/Leetcode/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1929-concatenation-of-array](https://github.com/Amruda-glitch/Leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Amruda-glitch/Leetcode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -56,6 +57,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0977-squares-of-a-sorted-array](https://github.com/Amruda-glitch/Leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Amruda-glitch/Leetcode/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Amruda-glitch/Leetcode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 ## Counting Sort
@@ -69,6 +71,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0027-remove-element](https://github.com/Amruda-glitch/Leetcode/tree/main/0027-remove-element/) | Easy |
 | [0344-reverse-string](https://github.com/Amruda-glitch/Leetcode/tree/main/0344-reverse-string/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/Amruda-glitch/Leetcode/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
+| [0977-squares-of-a-sorted-array](https://github.com/Amruda-glitch/Leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
