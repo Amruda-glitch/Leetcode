@@ -31,6 +31,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0142-linked-list-cycle-ii](https://github.com/Amruda-glitch/Leetcode/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0771-jewels-and-stones](https://github.com/Amruda-glitch/Leetcode/tree/main/0771-jewels-and-stones/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Amruda-glitch/Leetcode/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1805-number-of-different-integers-in-a-string](https://github.com/Amruda-glitch/Leetcode/tree/main/1805-number-of-different-integers-in-a-string/) | Easy |
@@ -76,6 +77,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/Amruda-glitch/Leetcode/tree/main/0011-container-with-most-water/) | Medium |
 | [0027-remove-element](https://github.com/Amruda-glitch/Leetcode/tree/main/0027-remove-element/) | Easy |
+| [0142-linked-list-cycle-ii](https://github.com/Amruda-glitch/Leetcode/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0344-reverse-string](https://github.com/Amruda-glitch/Leetcode/tree/main/0344-reverse-string/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/Amruda-glitch/Leetcode/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/Amruda-glitch/Leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
@@ -117,4 +119,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0238-product-of-array-except-self](https://github.com/Amruda-glitch/Leetcode/tree/main/0238-product-of-array-except-self/) | Medium |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0142-linked-list-cycle-ii](https://github.com/Amruda-glitch/Leetcode/tree/main/0142-linked-list-cycle-ii/) | Medium |
 <!---LeetCode Topics End-->
