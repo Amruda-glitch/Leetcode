@@ -1,20 +1,16 @@
 class Solution {
     public boolean canConstruct(String ransomNote, String magazine) {
 
-        int[] count = new int[26];
-
-        for (char c : magazine.toCharArray()) {
-            count[c - 'a']++;
+        HashMap<Character,Integer> hm = new HashMap<>();
+        for(char ch : magazine.toCharArray()){
+            hm.put(ch,hm.getOrDefault(ch,0)+1);
         }
-
-        for (char c : ransomNote.toCharArray()) {
-            count[c - 'a']--;
-
-            if (count[c - 'a'] < 0) {
+        for(char ch : ransomNote.toCharArray()){
+            if (!hm.containsKey(ch) || hm.get(ch)==0){
                 return false;
             }
+            hm.put(ch,hm.get(ch)-1);
         }
-
         return true;
     }
 }
