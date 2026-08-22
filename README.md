@@ -6,6 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0066-plus-one](https://github.com/Amruda-glitch/Leetcode/tree/main/0066-plus-one/) | Easy |
 | [0231-power-of-two](https://github.com/Amruda-glitch/Leetcode/tree/main/0231-power-of-two/) | Easy |
 | [0326-power-of-three](https://github.com/Amruda-glitch/Leetcode/tree/main/0326-power-of-three/) | Easy |
 | [0342-power-of-four](https://github.com/Amruda-glitch/Leetcode/tree/main/0342-power-of-four/) | Easy |
@@ -73,6 +74,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0027-remove-element](https://github.com/Amruda-glitch/Leetcode/tree/main/0027-remove-element/) | Easy |
 | [0049-group-anagrams](https://github.com/Amruda-glitch/Leetcode/tree/main/0049-group-anagrams/) | Medium |
 | [0053-maximum-subarray](https://github.com/Amruda-glitch/Leetcode/tree/main/0053-maximum-subarray/) | Medium |
+| [0066-plus-one](https://github.com/Amruda-glitch/Leetcode/tree/main/0066-plus-one/) | Easy |
 | [0075-sort-colors](https://github.com/Amruda-glitch/Leetcode/tree/main/0075-sort-colors/) | Medium |
 | [0118-pascals-triangle](https://github.com/Amruda-glitch/Leetcode/tree/main/0118-pascals-triangle/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Amruda-glitch/Leetcode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
