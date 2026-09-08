@@ -14,6 +14,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0367-valid-perfect-square](https://github.com/Amruda-glitch/Leetcode/tree/main/0367-valid-perfect-square/) | Easy |
 | [2413-smallest-even-multiple](https://github.com/Amruda-glitch/Leetcode/tree/main/2413-smallest-even-multiple/) | Easy |
 | [2544-alternating-digit-sum](https://github.com/Amruda-glitch/Leetcode/tree/main/2544-alternating-digit-sum/) | Easy |
+| [2575-find-the-divisibility-array-of-a-string](https://github.com/Amruda-glitch/Leetcode/tree/main/2575-find-the-divisibility-array-of-a-string/) | Medium |
 | [2651-calculate-delayed-arrival-time](https://github.com/Amruda-glitch/Leetcode/tree/main/2651-calculate-delayed-arrival-time/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -73,6 +74,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0680-valid-palindrome-ii](https://github.com/Amruda-glitch/Leetcode/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0771-jewels-and-stones](https://github.com/Amruda-glitch/Leetcode/tree/main/0771-jewels-and-stones/) | Easy |
 | [1805-number-of-different-integers-in-a-string](https://github.com/Amruda-glitch/Leetcode/tree/main/1805-number-of-different-integers-in-a-string/) | Easy |
+| [2575-find-the-divisibility-array-of-a-string](https://github.com/Amruda-glitch/Leetcode/tree/main/2575-find-the-divisibility-array-of-a-string/) | Medium |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -114,6 +116,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1929-concatenation-of-array](https://github.com/Amruda-glitch/Leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Amruda-glitch/Leetcode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2574-left-and-right-sum-differences](https://github.com/Amruda-glitch/Leetcode/tree/main/2574-left-and-right-sum-differences/) | Easy |
+| [2575-find-the-divisibility-array-of-a-string](https://github.com/Amruda-glitch/Leetcode/tree/main/2575-find-the-divisibility-array-of-a-string/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
